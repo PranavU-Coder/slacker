@@ -1,0 +1,11 @@
+[project]
+name = "slacker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.2.2",
+    "ruff>=0.15.16",
+    "slack-bolt>=1.28.0",
+]
